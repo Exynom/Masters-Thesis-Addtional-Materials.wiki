@@ -1,1 +1,1 @@
-![](brick_cad_exploded_anim_2.gif)
+![](https://github.com/Exynom/Masters-Thesis-Addtional-Materials/blob/main/brick_cad_exploded_anim_2.gif)
